@@ -12,7 +12,7 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
-const PORT = Number(process.env.MCP_PORT || 5001);
+const PORT = Number(process.env.PORT || process.env.MCP_PORT || 5001);
 
 const API_BASE_URL = (
   process.env.API_BASE_URL || "http://localhost:5000"
